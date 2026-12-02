@@ -23,8 +23,8 @@ export default function Home() {
           <ProjectCard project={statusCheck} />
           <ProjectCard project={findex} />
           <ProjectCard project={movieTheatre} />
-          <OpenSource />
           <Events />
+          <OpenSource />
           <Contact />
         </div>
         <footer className="mt-10 text-center text-xs text-muted">

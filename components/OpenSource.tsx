@@ -4,11 +4,17 @@ import { contributions } from "@/data/openSource";
 
 export default function OpenSource() {
   return (
-    <BentoCard id="open-source" className="group flex flex-col md:col-span-2">
+    <BentoCard
+      id="open-source"
+      className="group flex flex-col md:col-span-2 lg:col-span-4"
+    >
       <h2 className="text-lg font-semibold tracking-tight">Open source</h2>
-      <div className="mt-3 flex flex-1 flex-col gap-5">
+      <div className="mt-3 flex flex-1 flex-col divide-y divide-black/10 lg:flex-row lg:divide-x lg:divide-y-0">
         {contributions.map((c) => (
-          <div key={c.href} className="flex flex-1 flex-col">
+          <div
+            key={c.href}
+            className="flex flex-1 flex-col py-5 first:pt-0 last:pb-0 lg:px-6 lg:py-0 lg:first:pl-0 lg:last:pr-0"
+          >
             <p className="flex items-center gap-2 text-xs text-muted">
               <span className="rounded-full bg-emerald-500/15 px-2 py-0.5 font-medium text-emerald-700">
                 Merged

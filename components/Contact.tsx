@@ -27,7 +27,7 @@ const contactLinks = [
 
 export default function Contact() {
   return (
-    <BentoCard id="contact" className="md:col-span-2">
+    <BentoCard id="contact" className="md:col-span-2 lg:col-span-4">
       <h2 className="text-lg font-semibold tracking-tight">Get in touch</h2>
       <p className="mt-3 text-sm leading-6 text-muted">
         Open to interesting problems and good conversations.
